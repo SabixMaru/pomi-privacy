@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomi — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #fff6e8;
+      --surface: #ffffff;
+      --ink: #3f2e26;
+      --muted: #8a7669;
+      --accent: #f28c66;
+      --border: #f1e4d3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .blob {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #ffcca5 0%, #ffb380 100%);
+      box-shadow: inset 0 -4px 8px rgba(0,0,0,0.06);
+      position: relative;
+    }
+    .blob::before, .blob::after {
+      content: "";
+      position: absolute;
+      top: 16px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--ink);
+    }
+    .blob::before { left: 13px; }
+    .blob::after  { right: 13px; }
+    h1 {
+      font-size: 32px;
+      letter-spacing: -0.02em;
+      margin: 0;
+      font-weight: 700;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 4px 0 40px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 40px 0 12px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    p { margin: 0 0 14px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(242, 140, 102, 0.35);
+    }
+    a:hover { border-bottom-color: var(--accent); }
+    .answer {
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 8px 0 16px;
+    }
+    code {
+      background: var(--border);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="blob" aria-hidden="true"></div>
+      <h1>Pomi Privacy Policy</h1>
+    </header>
+    <p class="updated">Last updated: 19 May 2026</p>
+
+    <p>Pomi is a focus timer for iOS. It is built to be as private as we know how. This page explains exactly what that means.</p>
+
+    <h2>What we collect</h2>
+    <p class="answer">Nothing.</p>
+    <p>Pomi does not collect, store, transmit, or share any personal information about you. There are no accounts, no sign-ups, no analytics, no advertising SDKs, and no third-party trackers.</p>
+
+    <h2>What stays on your device</h2>
+    <p>The only data Pomi stores is your <strong>daily focused minutes</strong> — the small number you see at the top of the screen. This is saved using Apple&rsquo;s standard on-device storage (<code>UserDefaults</code>) and never leaves your iPhone. If you delete Pomi, this data is deleted with it.</p>
+
+    <h2>Notifications</h2>
+    <p>Pomi may ask permission to send notifications. If you allow this, Pomi schedules a single <strong>local notification</strong> on your device so it can alert you when a focus session ends. Local notifications are handled entirely by iOS — they do not involve any servers, and we never see them.</p>
+
+    <h2>Children</h2>
+    <p>Pomi is appropriate for all ages. It is not directed at children under 13 and does not knowingly collect data from anyone, including children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy is ever updated, the new version will be posted at this URL with a new &ldquo;Last updated&rdquo; date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Email <a href="mailto:realsabimaru@gmail.com">realsabimaru@gmail.com</a>.</p>
+
+    <footer>
+      &copy; 2026 Pomi. Made with care.
+    </footer>
+  </div>
+</body>
+</html>
