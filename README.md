@@ -1,7 +1,6 @@
 # pomi-privacy
 
-Privacy policy for the [Pomi](https://github.com/SabixMaru/pomi-app) iOS app.
+Public-facing pages for the [Pomi](https://github.com/SabixMaru/pomi-app) iOS app.
 
-Published at: https://sabixmaru.github.io/pomi-privacy/
-
-Source: [`index.html`](./index.html)
+- Privacy: https://sabixmaru.github.io/pomi-privacy/ &nbsp;&middot;&nbsp; [`index.html`](./index.html)
+- Support: https://sabixmaru.github.io/pomi-privacy/support.html &nbsp;&middot;&nbsp; [`support.html`](./support.html)
